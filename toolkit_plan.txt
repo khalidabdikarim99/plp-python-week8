@@ -1,0 +1,40 @@
+
+PERSONAL MINI-TOOLKIT - PROJECT PLAN
+
+PROJECT DESCRIPTION:
+The Personal Mini-Toolkit is a menu-driven Python program that provides three useful tools: a task manager, a basic calculator, and an even and odd number checker.
+
+TOOL 1: TASK MANAGER
+- Allow users to add tasks.
+- Display all saved tasks.
+- Allow users to remove tasks.
+- Store tasks in a Python list.
+
+TOOL 2: BASIC CALCULATOR
+- Ask the user to enter two numbers.
+- Allow addition, subtraction, multiplication and division.
+- Display the calculation result.
+- Prevent division by zero.
+
+TOOL 3: EVEN AND ODD CHECKER
+- Allow users to enter numbers.
+- Check whether each number is even or odd.
+- Count the total even and odd numbers.
+- Store entered numbers in a Python list.
+
+PROGRAM FLOW:
+1. Display the main menu.
+2. Ask the user to select a tool.
+3. Use if, elif and else to process the selection.
+4. Run the selected tool.
+5. Return to the main menu.
+6. Continue until the user selects Exit.
+
+PYTHON CONCEPTS:
+- Variables
+- Input and output
+- If, elif and else statements
+- For and while loops
+- Lists
+- Functions
+- Basic arithmetic operations
